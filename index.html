@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Glass Relay</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><i aria-hidden="true"></i><h1>Glass Relay</h1></div>
+    <div class="bench-control"><label for="bench">Teaching bench</label><select id="bench"></select></div>
+  </header>
+  <main>
+    <section class="workbench" aria-label="Optical bench">
+      <div class="bench-header">
+        <div><h2 id="bench-name"></h2><p>Turn the mirrors and flip the phase plate to pass both receivers.</p></div>
+        <div class="actions"><button id="undo" type="button">Undo</button><button id="reset" type="button">Reset</button></div>
+      </div>
+      <div class="surface">
+        <div class="optics"><canvas id="rays" aria-hidden="true"></canvas><div id="grid" aria-label="Optical grid"></div></div>
+        <div class="trace-tools"><span><i class="positive"></i> Positive amplitude</span><span><i class="negative"></i> Negative amplitude</span><button id="show-all" type="button" disabled>Show all rays</button></div>
+      </div>
+    </section>
+    <aside class="checks" aria-label="Receivers">
+      <h2>Receivers</h2>
+      <div id="verdict" role="status"></div>
+      <div id="readings"></div>
+      <details id="ended"><summary>Rays that missed a receiver <span id="stop-count"></span></summary><div id="stops"></div></details>
+      <div class="record-actions"><button id="export" type="button">Export setup</button><button id="import" type="button">Open setup</button><input id="file" type="file" accept="application/json,.json" hidden></div>
+      <p id="record-status" role="status"></p>
+    </aside>
+  </main>
+</body>
+</html>
