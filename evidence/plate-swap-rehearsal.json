@@ -1,0 +1,260 @@
+{
+  "format": 2,
+  "board": "first-light-drill",
+  "boardVersion": 1,
+  "moves": [],
+  "steps": [
+    {
+      "type": "gate"
+    },
+    {
+      "type": "phase",
+      "id": "phase"
+    },
+    {
+      "type": "phase",
+      "id": "return-phase"
+    },
+    {
+      "type": "gate"
+    }
+  ],
+  "reports": [
+    {
+      "order": "linked",
+      "passes": false,
+      "maxBlockedRun": 3,
+      "firstFault": 1,
+      "end": {
+        "plates": {
+          "phase": false,
+          "return-phase": true
+        },
+        "darkArrivals": [
+          8,
+          -8
+        ],
+        "brightIntensity": 256,
+        "darkState": "cancelled"
+      },
+      "checks": [
+        {
+          "index": 0,
+          "step": null,
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 1,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 1,
+          "problems": [
+            "main-fork gate is not allowed",
+            "blocked run reached 1, over the 0-step limit"
+          ],
+          "passes": false
+        },
+        {
+          "index": 2,
+          "step": {
+            "type": "phase",
+            "id": "phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 2,
+          "problems": [
+            "blocked run reached 2, over the 0-step limit"
+          ],
+          "passes": false
+        },
+        {
+          "index": 3,
+          "step": {
+            "type": "phase",
+            "id": "return-phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 3,
+          "problems": [
+            "blocked run reached 3, over the 0-step limit"
+          ],
+          "passes": false
+        },
+        {
+          "index": 4,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [
+            "main-fork gate is not allowed"
+          ],
+          "passes": false
+        }
+      ]
+    },
+    {
+      "order": "gate-3",
+      "passes": true,
+      "maxBlockedRun": 3,
+      "firstFault": null,
+      "end": {
+        "plates": {
+          "phase": false,
+          "return-phase": true
+        },
+        "darkArrivals": [
+          8,
+          -8
+        ],
+        "brightIntensity": 256,
+        "darkState": "cancelled"
+      },
+      "checks": [
+        {
+          "index": 0,
+          "step": null,
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 1,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 1,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 2,
+          "step": {
+            "type": "phase",
+            "id": "phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 2,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 3,
+          "step": {
+            "type": "phase",
+            "id": "return-phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 3,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 4,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [],
+          "passes": true
+        }
+      ]
+    },
+    {
+      "order": "gate-2",
+      "passes": false,
+      "maxBlockedRun": 3,
+      "firstFault": 3,
+      "end": {
+        "plates": {
+          "phase": false,
+          "return-phase": true
+        },
+        "darkArrivals": [
+          8,
+          -8
+        ],
+        "brightIntensity": 256,
+        "darkState": "cancelled"
+      },
+      "checks": [
+        {
+          "index": 0,
+          "step": null,
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 1,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 1,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 2,
+          "step": {
+            "type": "phase",
+            "id": "phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 2,
+          "problems": [],
+          "passes": true
+        },
+        {
+          "index": 3,
+          "step": {
+            "type": "phase",
+            "id": "return-phase"
+          },
+          "blocked": true,
+          "leak": false,
+          "blockedRun": 3,
+          "problems": [
+            "blocked run reached 3, over the 2-step limit"
+          ],
+          "passes": false
+        },
+        {
+          "index": 4,
+          "step": {
+            "type": "gate"
+          },
+          "blocked": false,
+          "leak": false,
+          "blockedRun": 0,
+          "problems": [],
+          "passes": true
+        }
+      ]
+    }
+  ]
+}

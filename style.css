@@ -28,6 +28,7 @@ main { width:min(1250px,100%); margin:0 auto; padding:clamp(22px,5vw,66px) clamp
 .part { display:grid; place-items:center; position:relative; width:70%; max-width:46px; aspect-ratio:1; border:1px solid #588170; border-radius:6px; background:#17352c; color:var(--mint); font-size:clamp(14px,3vw,26px); line-height:1; padding:0; user-select:none; }
 .part:is(button) { background:#224637; border-color:#91e3c2; }
 .part.phase[aria-pressed=true] { background:#412b27; border-color:var(--rust); color:var(--rust); }
+.part.splitter.shut { background:#3a2a26; border-color:#c98a3b; color:#e3b365; }
 .part.receiver { border-radius:50%; }
 .part.receiver[data-receive=unfed] { color:#93a9a1; background:#203029; border-color:#50695e; }
 .part.receiver[data-receive=cancelled] { color:#f2d490; border-color:#f2d490; background:#322c20; }
@@ -55,3 +56,42 @@ main { width:min(1250px,100%); margin:0 auto; padding:clamp(22px,5vw,66px) clamp
 #record-status { margin-top:8px; min-height:15px; color:var(--muted); font-size:.76rem; }
 @media (max-width:740px) { main { grid-template-columns:minmax(0,1fr); } .masthead { padding-inline:15px; } .bench-control label { display:none; } }
 @media (prefers-reduced-motion:no-preference) { .part:hover,.route:hover { transition:background-color .18s; } }
+
+.drill-console { margin-top:16px; padding:16px; background:#182a25; border:1px solid var(--line); border-radius:14px; }
+.drill-console h3,.timeline h3,.orders h2 { font:400 19px Georgia,serif; margin-bottom:6px; }
+#drill-hint { color:var(--muted); font-size:.8rem; line-height:1.5; margin-bottom:12px; }
+.drill-actions { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:9px; }
+.drill-actions button { font-size:.82rem; }
+.timeline { margin-top:16px; padding:16px; background:#182a25; border:1px solid var(--line); border-radius:14px; }
+.timeline-head { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+.timeline-nav { display:flex; gap:7px; }
+.timeline-nav button { font-size:.75rem; padding:.42rem .55rem; }
+#timeline-list { list-style:none; margin:12px 0 0; padding:0; display:grid; gap:7px; }
+.moment-button { display:grid; grid-template-columns:auto 1fr auto; gap:10px; align-items:center; width:100%; text-align:left; font-size:.82rem; }
+.moment-tag { color:#f2d490; font-variant-numeric:tabular-nums; }
+.moment-label { color:var(--muted); }
+.moment-state { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; padding:.18rem .45rem; border-radius:999px; border:1px solid var(--line); }
+.moment-state.cancelled { color:var(--mint); border-color:var(--mint); }
+.moment-state.blocked { color:#e3b365; border-color:#c98a3b; }
+.moment-state.leak { color:var(--rust); border-color:var(--rust); }
+.moment-state.lit { color:var(--muted); }
+.moment.active .moment-button { border-color:#f2d490; }
+.moment.leak .moment-button { border-color:var(--rust); }
+.snapshot { margin-top:14px; padding:14px; background:#14231e; border:1px solid var(--line); border-radius:9px; }
+.snapshot h4 { font:400 17px Georgia,serif; margin-bottom:10px; }
+.snapshot dl { display:grid; grid-template-columns:auto 1fr; gap:5px 14px; margin:0; font-size:.8rem; }
+.snapshot dt { color:var(--muted); }
+.snapshot dd { margin:0; font-variant-numeric:tabular-nums; }
+.evidence-head { margin:12px 0 5px; color:var(--muted); font-size:.76rem; text-transform:uppercase; letter-spacing:.07em; }
+.evidence { margin:0; padding-left:18px; display:grid; gap:4px; font-size:.77rem; color:#cfe2db; }
+.orders { margin:14px 0; padding-top:14px; border-top:1px solid var(--line); }
+.orders h2 { font:400 21px Georgia,serif; margin-bottom:10px; }
+#order-list { display:grid; gap:9px; }
+.order-card { background:#192c26; border:1px solid var(--line); border-left:3px solid var(--rust); border-radius:5px; padding:11px 12px; }
+.order-card.passed { border-left-color:var(--mint); }
+.order-card h3 { font-size:.85rem; font-weight:560; }
+.order-verdict { margin-top:5px; font-size:.8rem; color:var(--rust); }
+.order-card.passed .order-verdict { color:var(--mint); }
+.order-detail { margin-top:4px; font-size:.74rem; color:var(--muted); line-height:1.45; }
+.order-problems { margin:7px 0 0; padding-left:17px; font-size:.75rem; color:var(--rust); display:grid; gap:3px; }
+@media (max-width:740px) { .timeline-head { align-items:flex-start; } .moment-button { grid-template-columns:1fr auto; } .moment-label { grid-column:1 / -1; } }

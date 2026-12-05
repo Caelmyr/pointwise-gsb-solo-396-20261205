@@ -1,0 +1,18 @@
+{
+  "boards": [
+    "first-light",
+    "lower-deck"
+  ],
+  "darkRoutes": [
+    "Ray 1 · -8 · 8 steps",
+    "Ray 2 · +8 · 12 steps"
+  ],
+  "brightIntensity": 256,
+  "darkIntensity": 0,
+  "reload": true,
+  "undoChangesReceiver": true,
+  "rejectInvalidImport": true,
+  "importRestores": true,
+  "mobileWidth": 400,
+  "errors": []
+}

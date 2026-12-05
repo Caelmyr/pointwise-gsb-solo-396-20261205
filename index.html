@@ -15,19 +15,45 @@
   <main>
     <section class="workbench" aria-label="Optical bench">
       <div class="bench-header">
-        <div><h2 id="bench-name"></h2><p>Turn the mirrors and flip the phase plate to pass both receivers.</p></div>
+        <div><h2 id="bench-name"></h2><p id="bench-brief">Turn the mirrors and flip the phase plate to pass both receivers.</p></div>
         <div class="actions"><button id="undo" type="button">Undo</button><button id="reset" type="button">Reset</button></div>
       </div>
       <div class="surface">
         <div class="optics"><canvas id="rays" aria-hidden="true"></canvas><div id="grid" aria-label="Optical grid"></div></div>
         <div class="trace-tools"><span><i class="positive"></i> Positive amplitude</span><span><i class="negative"></i> Negative amplitude</span><button id="show-all" type="button" disabled>Show all rays</button></div>
       </div>
+      <section id="drill-console" class="drill-console" hidden aria-label="Plate-swap drill controls">
+        <h3>Submit a mechanical step</h3>
+        <p id="drill-hint">Each button is one submitted mechanical state. The linked crank flips both plates in a single step.</p>
+        <div class="drill-actions">
+          <button type="button" data-step='{"type":"phase","id":"phase"}'>Flip straight-arm plate</button>
+          <button type="button" data-step='{"type":"phase","id":"return-phase"}'>Flip return-arm plate (6,2)</button>
+          <button type="button" data-step='{"type":"couple"}'>Linked crank · both plates</button>
+          <button type="button" data-step='{"type":"gate"}'>Close / open fork gate (2,3)</button>
+        </div>
+      </section>
+      <section id="timeline" class="timeline" hidden aria-label="Step-by-step rehearsal">
+        <div class="timeline-head">
+          <h3>Rehearsal record</h3>
+          <div class="timeline-nav">
+            <button id="step-prev" type="button">Previous</button>
+            <button id="step-next" type="button">Next</button>
+            <button id="step-branch" type="button">Branch from this step</button>
+          </div>
+        </div>
+        <ol id="timeline-list"></ol>
+        <div id="snapshot" class="snapshot" aria-live="polite"></div>
+      </section>
     </section>
     <aside class="checks" aria-label="Receivers">
       <h2>Receivers</h2>
       <div id="verdict" role="status"></div>
       <div id="readings"></div>
       <details id="ended"><summary>Rays that missed a receiver <span id="stop-count"></span></summary><div id="stops"></div></details>
+      <section id="orders" class="orders" hidden aria-label="Work orders">
+        <h2>Work orders</h2>
+        <div id="order-list"></div>
+      </section>
       <div class="record-actions"><button id="export" type="button">Export setup</button><button id="import" type="button">Open setup</button><input id="file" type="file" accept="application/json,.json" hidden></div>
       <p id="record-status" role="status"></p>
     </aside>

@@ -1,5 +1,5 @@
 import {inside, key, positionIndex} from './boards.mjs';
-import {offsets, send} from './ports.mjs';
+import {offsets, send, turn} from './ports.mjs';
 
 export function trace(board, parts=board.parts) {
   const index = positionIndex(parts);
@@ -24,6 +24,10 @@ export function trace(board, parts=board.parts) {
       if (beam.seen.has(signature)) { stops.push({...reading,reason:'loop'}); break; }
       beam.seen.add(signature);
       const part = index.get(key(x,y));
+      if (part?.kind === 'splitter' && part.gate === 'closed' && heading === turn('E', part.rotation ?? 0)) {
+        stops.push({...reading,reason:'gate'});
+        break;
+      }
       if (part?.kind === 'receiver' && part.inputHeadings.includes(heading)) {
         if (!arrivals.has(part.id)) arrivals.set(part.id, []);
         arrivals.get(part.id).push(reading);
