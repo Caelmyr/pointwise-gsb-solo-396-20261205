@@ -1,0 +1,1977 @@
+{
+  "generatedAt": "2026-12-05T06:46:28.631Z",
+  "packs": [
+    {
+      "board": "first-light",
+      "routes": {
+        "direct": "emitter/lamp-split.1/fork.1",
+        "return": "emitter/lamp-split.1/fork.2"
+      },
+      "sites": [
+        {
+          "id": "return-2-2",
+          "kind": "return-only",
+          "cell": [
+            2,
+            2
+          ],
+          "heading": "N",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 3
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-3-1",
+          "kind": "return-only",
+          "cell": [
+            3,
+            1
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 5
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-4-1",
+          "kind": "return-only",
+          "cell": [
+            4,
+            1
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 6
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-5-1",
+          "kind": "return-only",
+          "cell": [
+            5,
+            1
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 7
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-6-2",
+          "kind": "return-only",
+          "cell": [
+            6,
+            2
+          ],
+          "heading": "S",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 9
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "shared-7-3",
+          "kind": "shared",
+          "cell": [
+            7,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 11,
+            "emitter/lamp-split.1/fork.1": 7
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1",
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8,
+            "emitter/lamp-split.1/fork.1": -8
+          }
+        },
+        {
+          "id": "direct-3-3",
+          "kind": "direct-only",
+          "cell": [
+            3,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.1": 3
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.1": 8
+          }
+        },
+        {
+          "id": "direct-5-3",
+          "kind": "direct-only",
+          "cell": [
+            5,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.1": 5
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.1": -8
+          }
+        }
+      ],
+      "contractBySite": [
+        {
+          "site": "return-2-2",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-3-1",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-4-1",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-5-1",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-6-2",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "shared-7-3",
+          "kind": "shared",
+          "holds": true,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "cancelled",
+              "amplitude": 0,
+              "intensity": 0,
+              "visits": 2,
+              "passes": true
+            }
+          ]
+        },
+        {
+          "site": "direct-3-3",
+          "kind": "direct-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": 0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "direct-5-3",
+          "kind": "direct-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": 0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "site": "shared-7-3",
+        "cell": [
+          7,
+          3
+        ],
+        "heading": "E",
+        "fraction": 0.01,
+        "slots": {
+          "emitter/lamp-split.1/fork.2": 11,
+          "emitter/lamp-split.1/fork.1": 7
+        },
+        "trial": {
+          "site": "shared-7-3",
+          "kind": "shared",
+          "fraction": 0.01,
+          "cutoff": 40,
+          "faultAt": 2,
+          "emissions": [
+            {
+              "time": 0
+            },
+            {
+              "time": 12
+            },
+            {
+              "time": 24
+            }
+          ],
+          "healthyContract": {
+            "holds": true,
+            "detail": [
+              {
+                "id": "bright",
+                "target": "bright",
+                "state": "lit",
+                "amplitude": 16,
+                "intensity": 256,
+                "visits": 1,
+                "passes": true
+              },
+              {
+                "id": "dark",
+                "target": "dark",
+                "state": "cancelled",
+                "amplitude": 0,
+                "intensity": 0,
+                "visits": 2,
+                "passes": true
+              }
+            ]
+          },
+          "healthyDarkArrivals": [
+            {
+              "route": "emitter/lamp-split.1/fork.1",
+              "amplitude": -7.92,
+              "sign": -1,
+              "time": 8
+            },
+            {
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 7.92,
+              "sign": 1,
+              "time": 12
+            }
+          ],
+          "monitorLog": [
+            {
+              "time": 7,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            },
+            {
+              "time": 11,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 19,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            },
+            {
+              "time": 23,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 31,
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            }
+          ],
+          "received": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 11,
+              "expectedSlot": 11,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 23,
+              "expectedSlot": 23,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "missed": [
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.2",
+              "expectedSlot": 35
+            }
+          ],
+          "alarms": [
+            {
+              "cycle": 2,
+              "time": 35,
+              "reason": "return slot closed with no return reading"
+            }
+          ],
+          "directPassages": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 7
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 19
+            },
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 31
+            }
+          ],
+          "evidenceRule": "only readings carrying the return route id count as returns",
+          "faultStops": [
+            {
+              "reason": "edge",
+              "at": [
+                6,
+                -1
+              ],
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 8,
+              "time": 34
+            }
+          ],
+          "faultExposed": true
+        }
+      },
+      "alternativeExposure": {
+        "site": "return-6-2",
+        "cell": [
+          6,
+          2
+        ],
+        "contractHolds": false,
+        "trial": {
+          "site": "return-6-2",
+          "kind": "return-only",
+          "fraction": 0.01,
+          "cutoff": 40,
+          "faultAt": 2,
+          "emissions": [
+            {
+              "time": 0
+            },
+            {
+              "time": 12
+            },
+            {
+              "time": 24
+            }
+          ],
+          "healthyContract": {
+            "holds": false,
+            "detail": [
+              {
+                "id": "bright",
+                "target": "bright",
+                "state": "lit",
+                "amplitude": 16,
+                "intensity": 256,
+                "visits": 1,
+                "passes": true
+              },
+              {
+                "id": "dark",
+                "target": "dark",
+                "state": "lit",
+                "amplitude": -0.08000000000000007,
+                "intensity": 0.006400000000000012,
+                "visits": 2,
+                "passes": false
+              }
+            ]
+          },
+          "healthyDarkArrivals": [
+            {
+              "route": "emitter/lamp-split.1/fork.1",
+              "amplitude": -8,
+              "sign": -1,
+              "time": 8
+            },
+            {
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 7.92,
+              "sign": 1,
+              "time": 12
+            }
+          ],
+          "monitorLog": [
+            {
+              "time": 9,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                6,
+                2
+              ],
+              "heading": "S",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 21,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                6,
+                2
+              ],
+              "heading": "S",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "received": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 9,
+              "expectedSlot": 9,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 21,
+              "expectedSlot": 21,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "missed": [
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.2",
+              "expectedSlot": 33
+            }
+          ],
+          "alarms": [
+            {
+              "cycle": 2,
+              "time": 33,
+              "reason": "return slot closed with no return reading"
+            }
+          ],
+          "directPassages": [],
+          "evidenceRule": "only readings carrying the return route id count as returns",
+          "faultStops": [
+            {
+              "reason": "edge",
+              "at": [
+                6,
+                -1
+              ],
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 8,
+              "time": 34
+            }
+          ],
+          "faultExposed": true
+        }
+      },
+      "directOnlySite": {
+        "site": "direct-3-3",
+        "contractHolds": false
+      },
+      "sweep": {
+        "feasible": [
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          }
+        ],
+        "rejected": 40
+      },
+      "naiveDetector": {
+        "claims": [
+          {
+            "cycle": 0,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 7
+          },
+          {
+            "cycle": 1,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 19
+          },
+          {
+            "cycle": 2,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 31
+          }
+        ],
+        "alarms": [],
+        "hidesFault": true
+      },
+      "infeasible": {
+        "shortWindow": {
+          "feasible": false,
+          "reason": "the read window closes before the faulted return slot, so a missing return can never be observed",
+          "context": {
+            "pmax": 0.05,
+            "cutoff": 34,
+            "floor": 0,
+            "minFraction": null,
+            "cycles": 3,
+            "interval": 12,
+            "faultAt": 2,
+            "returnSlot": 35,
+            "sharedCell": [
+              7,
+              3
+            ],
+            "earliestPossibleAlarm": 35
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        },
+        "greedyTap": {
+          "feasible": false,
+          "reason": "every marked site fails; see rejections",
+          "context": {
+            "context": {
+              "pmax": 0.05,
+              "cutoff": null,
+              "floor": 1,
+              "minFraction": 0.01,
+              "cycles": 3,
+              "interval": 12,
+              "faultAt": 2,
+              "returnSlot": 35,
+              "sharedCell": [
+                7,
+                3
+              ]
+            },
+            "rejections": [
+              {
+                "site": "return-2-2",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-3-1",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-4-1",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-5-1",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-6-2",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "shared-7-3",
+                "kind": "shared",
+                "reason": "floor cannot be reached within pmax",
+                "neededFraction": 0.125,
+                "pmax": 0.05,
+                "weakestBeam": 8,
+                "floor": 1
+              },
+              {
+                "site": "direct-3-3",
+                "kind": "direct-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": 0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "direct-5-3",
+                "kind": "direct-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": 0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              }
+            ]
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        },
+        "noTap": {
+          "feasible": false,
+          "reason": "no legal tap fraction: pmax must lie in (0, 1)",
+          "context": {
+            "pmax": 0
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        }
+      }
+    },
+    {
+      "board": "lower-deck",
+      "routes": {
+        "direct": "emitter/lamp-split.1/fork.1",
+        "return": "emitter/lamp-split.1/fork.2"
+      },
+      "sites": [
+        {
+          "id": "return-2-4",
+          "kind": "return-only",
+          "cell": [
+            2,
+            4
+          ],
+          "heading": "S",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 3
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-3-5",
+          "kind": "return-only",
+          "cell": [
+            3,
+            5
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 5
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-4-5",
+          "kind": "return-only",
+          "cell": [
+            4,
+            5
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 6
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-5-5",
+          "kind": "return-only",
+          "cell": [
+            5,
+            5
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 7
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "return-6-4",
+          "kind": "return-only",
+          "cell": [
+            6,
+            4
+          ],
+          "heading": "N",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 9
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8
+          }
+        },
+        {
+          "id": "shared-7-3",
+          "kind": "shared",
+          "cell": [
+            7,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.2": 11,
+            "emitter/lamp-split.1/fork.1": 7
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1",
+            "emitter/lamp-split.1/fork.2"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.2": 8,
+            "emitter/lamp-split.1/fork.1": -8
+          }
+        },
+        {
+          "id": "direct-3-3",
+          "kind": "direct-only",
+          "cell": [
+            3,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.1": 3
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.1": 8
+          }
+        },
+        {
+          "id": "direct-5-3",
+          "kind": "direct-only",
+          "cell": [
+            5,
+            3
+          ],
+          "heading": "E",
+          "slots": {
+            "emitter/lamp-split.1/fork.1": 5
+          },
+          "routes": [
+            "emitter/lamp-split.1/fork.1"
+          ],
+          "amplitudes": {
+            "emitter/lamp-split.1/fork.1": -8
+          }
+        }
+      ],
+      "contractBySite": [
+        {
+          "site": "return-2-4",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-3-5",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-4-5",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-5-5",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "return-6-4",
+          "kind": "return-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": -0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "shared-7-3",
+          "kind": "shared",
+          "holds": true,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "cancelled",
+              "amplitude": 0,
+              "intensity": 0,
+              "visits": 2,
+              "passes": true
+            }
+          ]
+        },
+        {
+          "site": "direct-3-3",
+          "kind": "direct-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": 0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        },
+        {
+          "site": "direct-5-3",
+          "kind": "direct-only",
+          "holds": false,
+          "detail": [
+            {
+              "id": "bright",
+              "target": "bright",
+              "state": "lit",
+              "amplitude": 16,
+              "intensity": 256,
+              "visits": 1,
+              "passes": true
+            },
+            {
+              "id": "dark",
+              "target": "dark",
+              "state": "lit",
+              "amplitude": 0.08000000000000007,
+              "intensity": 0.006400000000000012,
+              "visits": 2,
+              "passes": false
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "site": "shared-7-3",
+        "cell": [
+          7,
+          3
+        ],
+        "heading": "E",
+        "fraction": 0.01,
+        "slots": {
+          "emitter/lamp-split.1/fork.2": 11,
+          "emitter/lamp-split.1/fork.1": 7
+        },
+        "trial": {
+          "site": "shared-7-3",
+          "kind": "shared",
+          "fraction": 0.01,
+          "cutoff": 40,
+          "faultAt": 2,
+          "emissions": [
+            {
+              "time": 0
+            },
+            {
+              "time": 12
+            },
+            {
+              "time": 24
+            }
+          ],
+          "healthyContract": {
+            "holds": true,
+            "detail": [
+              {
+                "id": "bright",
+                "target": "bright",
+                "state": "lit",
+                "amplitude": 16,
+                "intensity": 256,
+                "visits": 1,
+                "passes": true
+              },
+              {
+                "id": "dark",
+                "target": "dark",
+                "state": "cancelled",
+                "amplitude": 0,
+                "intensity": 0,
+                "visits": 2,
+                "passes": true
+              }
+            ]
+          },
+          "healthyDarkArrivals": [
+            {
+              "route": "emitter/lamp-split.1/fork.1",
+              "amplitude": -7.92,
+              "sign": -1,
+              "time": 8
+            },
+            {
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 7.92,
+              "sign": 1,
+              "time": 12
+            }
+          ],
+          "monitorLog": [
+            {
+              "time": 7,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            },
+            {
+              "time": 11,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 19,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            },
+            {
+              "time": 23,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 31,
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.1",
+              "cell": [
+                7,
+                3
+              ],
+              "heading": "E",
+              "beamAmplitude": -8,
+              "read": -0.08,
+              "sign": -1
+            }
+          ],
+          "received": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 11,
+              "expectedSlot": 11,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 23,
+              "expectedSlot": 23,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "missed": [
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.2",
+              "expectedSlot": 35
+            }
+          ],
+          "alarms": [
+            {
+              "cycle": 2,
+              "time": 35,
+              "reason": "return slot closed with no return reading"
+            }
+          ],
+          "directPassages": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 7
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 19
+            },
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.1",
+              "time": 31
+            }
+          ],
+          "evidenceRule": "only readings carrying the return route id count as returns",
+          "faultStops": [
+            {
+              "reason": "edge",
+              "at": [
+                6,
+                7
+              ],
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 8,
+              "time": 34
+            }
+          ],
+          "faultExposed": true
+        }
+      },
+      "alternativeExposure": {
+        "site": "return-6-4",
+        "cell": [
+          6,
+          4
+        ],
+        "contractHolds": false,
+        "trial": {
+          "site": "return-6-4",
+          "kind": "return-only",
+          "fraction": 0.01,
+          "cutoff": 40,
+          "faultAt": 2,
+          "emissions": [
+            {
+              "time": 0
+            },
+            {
+              "time": 12
+            },
+            {
+              "time": 24
+            }
+          ],
+          "healthyContract": {
+            "holds": false,
+            "detail": [
+              {
+                "id": "bright",
+                "target": "bright",
+                "state": "lit",
+                "amplitude": 16,
+                "intensity": 256,
+                "visits": 1,
+                "passes": true
+              },
+              {
+                "id": "dark",
+                "target": "dark",
+                "state": "lit",
+                "amplitude": -0.08000000000000007,
+                "intensity": 0.006400000000000012,
+                "visits": 2,
+                "passes": false
+              }
+            ]
+          },
+          "healthyDarkArrivals": [
+            {
+              "route": "emitter/lamp-split.1/fork.1",
+              "amplitude": -8,
+              "sign": -1,
+              "time": 8
+            },
+            {
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 7.92,
+              "sign": 1,
+              "time": 12
+            }
+          ],
+          "monitorLog": [
+            {
+              "time": 9,
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                6,
+                4
+              ],
+              "heading": "N",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "time": 21,
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "cell": [
+                6,
+                4
+              ],
+              "heading": "N",
+              "beamAmplitude": 8,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "received": [
+            {
+              "cycle": 0,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 9,
+              "expectedSlot": 9,
+              "read": 0.08,
+              "sign": 1
+            },
+            {
+              "cycle": 1,
+              "route": "emitter/lamp-split.1/fork.2",
+              "time": 21,
+              "expectedSlot": 21,
+              "read": 0.08,
+              "sign": 1
+            }
+          ],
+          "missed": [
+            {
+              "cycle": 2,
+              "route": "emitter/lamp-split.1/fork.2",
+              "expectedSlot": 33
+            }
+          ],
+          "alarms": [
+            {
+              "cycle": 2,
+              "time": 33,
+              "reason": "return slot closed with no return reading"
+            }
+          ],
+          "directPassages": [],
+          "evidenceRule": "only readings carrying the return route id count as returns",
+          "faultStops": [
+            {
+              "reason": "edge",
+              "at": [
+                6,
+                7
+              ],
+              "route": "emitter/lamp-split.1/fork.2",
+              "amplitude": 8,
+              "time": 34
+            }
+          ],
+          "faultExposed": true
+        }
+      },
+      "directOnlySite": {
+        "site": "direct-3-3",
+        "contractHolds": false
+      },
+      "sweep": {
+        "feasible": [
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.01,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.05,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.25,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 35,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 36,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          },
+          {
+            "site": "shared-7-3",
+            "kind": "shared",
+            "fraction": 0.5,
+            "cutoff": 40,
+            "earliestAlarm": 35,
+            "monitorLoadPerCycle": 2
+          }
+        ],
+        "rejected": 40
+      },
+      "naiveDetector": {
+        "claims": [
+          {
+            "cycle": 0,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 7
+          },
+          {
+            "cycle": 1,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 19
+          },
+          {
+            "cycle": 2,
+            "claimedRoute": "emitter/lamp-split.1/fork.1",
+            "actualReturnRoute": "emitter/lamp-split.1/fork.2",
+            "mistaken": true,
+            "time": 31
+          }
+        ],
+        "alarms": [],
+        "hidesFault": true
+      },
+      "infeasible": {
+        "shortWindow": {
+          "feasible": false,
+          "reason": "the read window closes before the faulted return slot, so a missing return can never be observed",
+          "context": {
+            "pmax": 0.05,
+            "cutoff": 34,
+            "floor": 0,
+            "minFraction": null,
+            "cycles": 3,
+            "interval": 12,
+            "faultAt": 2,
+            "returnSlot": 35,
+            "sharedCell": [
+              7,
+              3
+            ],
+            "earliestPossibleAlarm": 35
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        },
+        "greedyTap": {
+          "feasible": false,
+          "reason": "every marked site fails; see rejections",
+          "context": {
+            "context": {
+              "pmax": 0.05,
+              "cutoff": null,
+              "floor": 1,
+              "minFraction": 0.01,
+              "cycles": 3,
+              "interval": 12,
+              "faultAt": 2,
+              "returnSlot": 35,
+              "sharedCell": [
+                7,
+                3
+              ]
+            },
+            "rejections": [
+              {
+                "site": "return-2-4",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-3-5",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-4-5",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-5-5",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "return-6-4",
+                "kind": "return-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": -0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "shared-7-3",
+                "kind": "shared",
+                "reason": "floor cannot be reached within pmax",
+                "neededFraction": 0.125,
+                "pmax": 0.05,
+                "weakestBeam": 8,
+                "floor": 1
+              },
+              {
+                "site": "direct-3-3",
+                "kind": "direct-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": 0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              },
+              {
+                "site": "direct-5-3",
+                "kind": "direct-only",
+                "reason": "main-exit contract broken",
+                "dark": {
+                  "id": "dark",
+                  "target": "dark",
+                  "state": "lit",
+                  "amplitude": 0.40000000000000036,
+                  "intensity": 0.16000000000000028,
+                  "visits": 2,
+                  "passes": false
+                }
+              }
+            ]
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        },
+        "noTap": {
+          "feasible": false,
+          "reason": "no legal tap fraction: pmax must lie in (0, 1)",
+          "context": {
+            "pmax": 0
+          },
+          "check": "rerun runTrial/searchPlans with these exact parameters; every admissible choice is listed in rejections"
+        }
+      }
+    }
+  ]
+}
